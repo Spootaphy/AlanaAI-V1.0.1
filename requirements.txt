@@ -1,0 +1,7 @@
+tkinter
+pyttsx3
+SpeechRecognition
+pyaudio
+scapy
+requests
+beautifulsoup4
